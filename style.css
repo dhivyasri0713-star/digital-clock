@@ -1,0 +1,100 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #17132f, #493078);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 40px 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #d5c8f5;
+    margin-bottom: 25px;
+}
+
+.clock-box {
+    background: #211a3e;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 35px;
+}
+
+.clock-box h2 {
+    font-size: 55px;
+    color: #c9a7ff;
+    letter-spacing: 5px;
+}
+
+#date {
+    margin-top: 12px;
+    color: #ddd;
+}
+
+.count-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.countdown-box {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.countdown-box div {
+    background: #211a3e;
+    padding: 20px 15px;
+    border-radius: 12px;
+    min-width: 100px;
+}
+
+.countdown-box h2 {
+    color: #c9a7ff;
+    font-size: 30px;
+}
+
+.countdown-box p {
+    color: #ddd;
+    margin-top: 8px;
+}
+
+.footer-text {
+    margin-top: 35px;
+    color: #d5c8f5;
+    font-style: italic;
+}
+
+@media (max-width: 500px) {
+    .clock-box h2 {
+        font-size: 36px;
+    }
+
+    .container {
+        padding: 30px 15px;
+    }
+}
